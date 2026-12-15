@@ -1,7 +1,7 @@
 {
-  "snapshot_date": "2026-11-08",
-  "generated_at": "2026-11-15T04:15:21-0500",
-  "source": "RollEntry_20261108.gpkg",
+  "snapshot_date": "2026-12-13",
+  "generated_at": "2026-12-15T04:15:20-0500",
+  "source": "RollEntry_20261213.gpkg",
   "fields": ["OBJECTID", "Roll_No_Txt", "Property_Address", "Municipality", "Muni_Name_With_Typ", "Asmt_Roll", "Dwelling_Units", "Frontage_or_Area", "Total_Value", "Asmt_Rpt_Url"],
   "simplify_tolerance_deg": 0.0001,
   "munis": {
@@ -82,7 +82,7 @@
     },
     "BRENDA-WASKADA (MUNICIPALITY)": {
       "file": "BRENDA-WASKADA_MUNICIPALITY.json",
-      "count": 1812,
+      "count": 1813,
       "muni_no": 109
     },
     "BROCHET (NORTHERN COMMUNITY)": {
@@ -102,7 +102,7 @@
     },
     "CARBERRY (TOWN)": {
       "file": "CARBERRY_TOWN.json",
-      "count": 918,
+      "count": 919,
       "muni_no": 407
     },
     "CARMAN (TOWN)": {
@@ -182,12 +182,12 @@
     },
     "DE SALABERRY (RM)": {
       "file": "DE_SALABERRY_RM.json",
-      "count": 3349,
+      "count": 3355,
       "muni_no": 119
     },
     "DELORAINE-WINCHESTER (MUNICIPALITY)": {
       "file": "DELORAINE-WINCHESTER_MUNICIPALITY.json",
-      "count": 2298,
+      "count": 2299,
       "muni_no": 205
     },
     "DUCK BAY (NORTHERN COMMUNITY)": {
@@ -217,17 +217,17 @@
     },
     "ELLICE-ARCHIE (RM)": {
       "file": "ELLICE-ARCHIE_RM.json",
-      "count": 2326,
+      "count": 2327,
       "muni_no": 101
     },
     "ELTON (RM)": {
       "file": "ELTON_RM.json",
-      "count": 1500,
+      "count": 1519,
       "muni_no": 124
     },
     "EMERSON-FRANKLIN (MUNICIPALITY)": {
       "file": "EMERSON-FRANKLIN_MUNICIPALITY.json",
-      "count": 3368,
+      "count": 3369,
       "muni_no": 127
     },
     "ETHELBERT (MUNICIPALITY)": {
@@ -312,12 +312,12 @@
     },
     "HANOVER (RM)": {
       "file": "HANOVER_RM.json",
-      "count": 7905,
+      "count": 7910,
       "muni_no": 135
     },
     "HARRISON PARK (MUNICIPALITY)": {
       "file": "HARRISON_PARK_MUNICIPALITY.json",
-      "count": 4275,
+      "count": 4272,
       "muni_no": 609
     },
     "HARWILL (NORTHERN COMMUNITY)": {
@@ -377,12 +377,12 @@
     },
     "KILLARNEY TURTLE MOUNTAIN (MUNICIPALITY)": {
       "file": "KILLARNEY_TURTLE_MOUNTAIN_MUNICIPALITY.json",
-      "count": 3671,
+      "count": 3672,
       "muni_no": 196
     },
     "LA BROQUERIE (RM)": {
       "file": "LA_BROQUERIE_RM.json",
-      "count": 3669,
+      "count": 3670,
       "muni_no": 138
     },
     "LAC DU BONNET (RM)": {
@@ -397,7 +397,7 @@
     },
     "LAKESHORE (RM)": {
       "file": "LAKESHORE_RM.json",
-      "count": 3452,
+      "count": 3451,
       "muni_no": 143
     },
     "LEAF RAPIDS (TOWN)": {
@@ -417,7 +417,7 @@
     },
     "LORNE (MUNICIPALITY)": {
       "file": "LORNE_MUNICIPALITY.json",
-      "count": 3015,
+      "count": 3014,
       "muni_no": 144
     },
     "LOUISE (MUNICIPALITY)": {
@@ -497,7 +497,7 @@
     },
     "MORRIS (RM)": {
       "file": "MORRIS_RM.json",
-      "count": 3976,
+      "count": 3978,
       "muni_no": 152
     },
     "MORRIS (TOWN)": {
@@ -567,7 +567,7 @@
     },
     "OAKVIEW (RM)": {
       "file": "OAKVIEW_RM.json",
-      "count": 2769,
+      "count": 2770,
       "muni_no": 107
     },
     "PELICAN RAPIDS (NORTHERN COMMUNITY)": {
@@ -597,7 +597,7 @@
     },
     "PINEY (RM)": {
       "file": "PINEY_RM.json",
-      "count": 3769,
+      "count": 3779,
       "muni_no": 610
     },
     "PIPESTONE (RM)": {
@@ -642,17 +642,17 @@
     },
     "REYNOLDS (RM)": {
       "file": "REYNOLDS_RM.json",
-      "count": 5044,
+      "count": 5043,
       "muni_no": 611
     },
     "RHINELAND (MUNICIPALITY)": {
       "file": "RHINELAND_MUNICIPALITY.json",
-      "count": 5158,
+      "count": 5164,
       "muni_no": 164
     },
     "RIDING MOUNTAIN WEST (RM)": {
       "file": "RIDING_MOUNTAIN_WEST_RM.json",
-      "count": 4051,
+      "count": 4044,
       "muni_no": 181
     },
     "RITCHOT (RM)": {
@@ -727,7 +727,7 @@
     },
     "SIFTON (RM)": {
       "file": "SIFTON_RM.json",
-      "count": 2428,
+      "count": 2429,
       "muni_no": 184
     },
     "SNOW LAKE (TOWN)": {
@@ -882,7 +882,7 @@
     },
     "WALLACE-WOODWORTH (RM)": {
       "file": "WALLACE-WOODWORTH_RM.json",
-      "count": 4456,
+      "count": 4457,
       "muni_no": 199
     },
     "WATERHEN (NORTHERN COMMUNITY)": {
@@ -907,12 +907,12 @@
     },
     "WHITEHEAD (RM)": {
       "file": "WHITEHEAD_RM.json",
-      "count": 1674,
+      "count": 1675,
       "muni_no": 202
     },
     "WHITEMOUTH (RM)": {
       "file": "WHITEMOUTH_RM.json",
-      "count": 2388,
+      "count": 2389,
       "muni_no": 203
     },
     "WINKLER (CITY)": {

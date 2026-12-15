@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-11-15T09:15:22.929Z",
- "snapshot_date": "2026-11-08",
- "source": "RollEntry_20261108.gpkg",
- "streets": 18924,
+ "generated_at": "2026-12-15T09:15:22.111Z",
+ "snapshot_date": "2026-12-13",
+ "source": "RollEntry_20261213.gpkg",
+ "streets": 18925,
  "munis": {
   "AGHAMING (NORTHERN SETTLEMENT)": {
    "file": "AGHAMING_NORTHERN_SETTLEMENT.json",
@@ -146,7 +146,7 @@
   },
   "CRANE RIVER (NORTHERN COMMUNITY)": {
    "file": "CRANE_RIVER_NORTHERN_COMMUNITY.json",
-   "count": 5,
+   "count": 6,
    "muni_no": 727
   },
   "CROSS LAKE (NORTHERN COMMUNITY)": {
@@ -166,7 +166,7 @@
   },
   "DAUPHIN (RM)": {
    "file": "DAUPHIN_RM.json",
-   "count": 66,
+   "count": 67,
    "muni_no": 118
   },
   "DAUPHIN RIVER (NORTHERN COMMUNITY)": {
@@ -181,7 +181,7 @@
   },
   "DE SALABERRY (RM)": {
    "file": "DE_SALABERRY_RM.json",
-   "count": 337,
+   "count": 338,
    "muni_no": 119
   },
   "DELORAINE-WINCHESTER (MUNICIPALITY)": {
@@ -236,7 +236,7 @@
   },
   "FISHER (RM)": {
    "file": "FISHER_RM.json",
-   "count": 141,
+   "count": 140,
    "muni_no": 605
   },
   "FISHER BAY (NORTHERN COMMUNITY)": {
@@ -371,7 +371,7 @@
   },
   "KELSEY (RM)": {
    "file": "KELSEY_RM.json",
-   "count": 187,
+   "count": 184,
    "muni_no": 604
   },
   "KILLARNEY TURTLE MOUNTAIN (MUNICIPALITY)": {
@@ -381,12 +381,12 @@
   },
   "LA BROQUERIE (RM)": {
    "file": "LA_BROQUERIE_RM.json",
-   "count": 295,
+   "count": 296,
    "muni_no": 138
   },
   "LAC DU BONNET (RM)": {
    "file": "LAC_DU_BONNET_RM.json",
-   "count": 316,
+   "count": 318,
    "muni_no": 139
   },
   "LAC DU BONNET (TOWN)": {
@@ -396,7 +396,7 @@
   },
   "LAKESHORE (RM)": {
    "file": "LAKESHORE_RM.json",
-   "count": 134,
+   "count": 135,
    "muni_no": 143
   },
   "LEAF RAPIDS (TOWN)": {
@@ -496,7 +496,7 @@
   },
   "MORRIS (RM)": {
    "file": "MORRIS_RM.json",
-   "count": 159,
+   "count": 160,
    "muni_no": 152
   },
   "MORRIS (TOWN)": {
@@ -641,7 +641,7 @@
   },
   "REYNOLDS (RM)": {
    "file": "REYNOLDS_RM.json",
-   "count": 202,
+   "count": 203,
    "muni_no": 611
   },
   "RHINELAND (MUNICIPALITY)": {
@@ -651,7 +651,7 @@
   },
   "RIDING MOUNTAIN WEST (RM)": {
    "file": "RIDING_MOUNTAIN_WEST_RM.json",
-   "count": 74,
+   "count": 75,
    "muni_no": 181
   },
   "RITCHOT (RM)": {
@@ -786,22 +786,22 @@
   },
   "STE ANNE (RM)": {
    "file": "STE_ANNE_RM.json",
-   "count": 188,
+   "count": 187,
    "muni_no": 175
   },
   "STE ANNE (TOWN)": {
    "file": "STE_ANNE_TOWN.json",
-   "count": 72,
+   "count": 70,
    "muni_no": 351
   },
   "STE. ROSE (MUNICIPALITY)": {
    "file": "STE._ROSE_MUNICIPALITY.json",
-   "count": 86,
+   "count": 87,
    "muni_no": 359
   },
   "STEINBACH (CITY)": {
    "file": "STEINBACH_CITY.json",
-   "count": 256,
+   "count": 255,
    "muni_no": 451
   },
   "STONEWALL (TOWN)": {
@@ -866,7 +866,7 @@
   },
   "VICTORIA BEACH (RM)": {
    "file": "VICTORIA_BEACH_RM.json",
-   "count": 108,
+   "count": 107,
    "muni_no": 198
   },
   "VIRDEN (TOWN)": {
@@ -916,7 +916,7 @@
   },
   "WINKLER (CITY)": {
    "file": "WINKLER_CITY.json",
-   "count": 332,
+   "count": 331,
    "muni_no": 463
   },
   "WINNIPEG BEACH (TOWN)": {
